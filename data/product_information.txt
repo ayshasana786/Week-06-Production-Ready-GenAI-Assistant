@@ -1,0 +1,22 @@
+DStarix AI Assistant Product Information
+
+Product Name:
+DStarix Document Intelligence Assistant
+
+Purpose:
+The assistant helps employees find information from company documents using Generative AI and Retrieval-Augmented Generation.
+
+Main Features:
+1. Upload PDF and TXT documents.
+2. Extract text from documents.
+3. Split documents into smaller chunks.
+4. Generate embeddings for the chunks.
+5. Store embeddings using FAISS.
+6. Retrieve relevant information using semantic search.
+7. Generate answers using Google Gemini.
+
+Technology:
+Python, FastAPI, LangChain, Google Gemini, FAISS.
+
+Target Users:
+Employees who need quick answers from internal company documents.

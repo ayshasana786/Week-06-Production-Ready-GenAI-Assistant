@@ -1,0 +1,11 @@
+DStarix AI Assistant
+
+DStarix AI Assistant is a Generative AI application designed to answer questions using company documents.
+
+The assistant uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents before generating an answer.
+
+The system supports document processing, text chunking, embeddings, vector search, and large language model responses.
+
+Users can upload documents and ask questions about the information contained in those documents.
+
+The application is built using Python, FastAPI, LangChain, Gemini, and FAISS.
